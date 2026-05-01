@@ -5,6 +5,11 @@ cd todo-app-react
 npm install
 npm run dev
 
+
+# Run + Build
+npm run dev      # dev server ที่ http://localhost:5173
+npm run build    # สร้าง production bundle ใน dist/
+npm run preview  # ลอง preview production
 ```
 
 ![Video](Screen%20Recording%202569-05-01%20at%2023.37.33.gif)
