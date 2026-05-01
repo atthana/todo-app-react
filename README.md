@@ -1,5 +1,8 @@
 # React + Vite + LocalStorage for Learning
 
+### Path
+`/Users/atthana/Desktop/Private_Q/Projects/todo-app-react`
+
 ```
 cd todo-app-react
 npm install
